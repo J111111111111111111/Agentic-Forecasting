@@ -2,7 +2,7 @@
 
 This Python project forecasts the next Friday’s S&P 500 close. Three agents collect and validate market data, evaluate forecasting models with walk-forward backtests, and generate forecasts from a frozen model. The repository includes the data snapshots and verification scripts needed to reproduce the results offline.
 
-> Developed solely by **Jimmy Tran** as coursework for UCL (MSc Banking and Digital Finance).
+> Developed by **Jimmy Tran** as coursework for UCL (MSc Banking and Digital Finance).
 
 ## How accurate were the forecasts?
 
