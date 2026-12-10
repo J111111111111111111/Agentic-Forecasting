@@ -12,29 +12,28 @@ In the final test period of the `r19` study, the momentum-and-volatility model�
 
 ---
 
+## Tech Stack & Quantitative Methods
+
+- **Languages & Libraries:** Python 3.12, `pandas`, `NumPy`, `exchange-calendars`, `pytest`
+- **Models:** Random-Walk Benchmark, OLS, Ridge Regression (α = 1, 10), Recency-Weighted Ridge, MAPE-Weighted LAD, Huber Regression
+- **Features:** Causal 5-day & 20-day momentum, 20-day realised log-return volatility, 10-year US Treasury yield levels & changes
+- **Data & Verification:** Yahoo Finance (`^GSPC`, `^VIX`), FRED (`DGS10`), optional LSEG Workspace API, SHA-256 snapshot manifests, 50-digit `Decimal` independent arithmetic audits
+
+---
+
 ## System Architecture
 
 The pipeline separates data ingestion, model discovery, and live execution into three independent Python packages so that no single component can silently alter inputs, leak future outcomes, or self-approve a forecast:
 
-```text
-┌─────────────────────────────┐
-│  Agent 1: Data Acquisition  │  Yahoo Finance, FRED, optional LSEG Workspace
-│  (src/agent1/)              │  → Standardised CSVs, SHA-256 manifests, quality & cutoff checks
-└──────────────┬──────────────┘
-               │ Immutable frozen training / inference snapshots
-               ▼
-┌─────────────────────────────┐
-│  Agent 2: Quant Research    │  Causal factors (momentum, volatility, yields)
-│  (src/agent2/)              │  → Walk-forward backtests, No-Change / OLS / Ridge / LAD / Huber
-│  + Research Suite           │  → Frozen model states, tail diagnostics, Methods Library
-│  (src/contributors/jimmy/)  │
-└──────────────┬──────────────┘
-               │ Externally approved, hash-pinned model state
-               ▼
-┌─────────────────────────────┐
-│  Agent 3: Frozen Execution  │  Strict input & state hash verification
-│  (src/agent3/)              │  → Point forecast, unchanged-price benchmark, independent arithmetic check
-└─────────────────────────────┘
+```mermaid
+flowchart LR
+    A["<b>Agent 1: Data Acquisition</b><br/><i>src/agent1/</i><br/>Yahoo Finance · FRED · LSEG<br/>Cutoff &amp; vintage checks<br/>SHA-256 frozen snapshots"]
+    B["<b>Agent 2: Quant Research</b><br/><i>src/agent2/ &amp; src/contributors/jimmy/</i><br/>Causal factors &amp; walk-forward backtests<br/>OLS · Ridge · LAD · Huber<br/>Frozen states &amp; tail diagnostics"]
+    C["<b>Agent 3: Frozen Execution</b><br/><i>src/agent3/</i><br/>Hash-pinned state &amp; input checks<br/>Point forecast &amp; benchmark<br/>Independent arithmetic audit"]
+
+    A -- "Immutable training &amp; inference CSVs + manifests" --> B
+    B -- "Externally approved frozen model state" --> C
+    A -. "Verified inference snapshot" .-> C
 ```
 
 ### Component Breakdown
@@ -63,14 +62,16 @@ The pipeline separates data ingestion, model discovery, and live execution into 
 
 In the controlled `r19` study (711 SPX trading sessions split chronologically into 426 training / 142 validation / 143 final-test sessions, comparing minute-derived vs. daily Yahoo closes across 18 configured model variants):
 
+![S&P 500 1-Week Forecasting — Final Held-Out Test MAPE Comparison](docs/r19_model_comparison.svg)
+
 | Model Family | Training MAPE (Minute / Daily) | Validation MAPE (Minute / Daily) | Final Test MAPE (Minute / Daily) | Final Test Max APE (Minute) |
 |---|---:|---:|---:|---:|
 | **Unchanged (Random Walk Benchmark)** | 2.0588% / 2.0590% | 1.2778% / 1.2801% | 1.6544% / 1.6486% | 4.2270% |
 | **OLS (Expanding)** | 2.1081% / 2.1083% | 1.2477% / 1.2444% | 1.5999% / 1.5946% | 4.2278% |
-| **Ridge ($\alpha = 1$)** | 2.1076% / 2.1077% | 1.2481% / 1.2448% | 1.5999% / 1.5946% | 4.2230% |
-| **Ridge ($\alpha = 10$)** | 2.1036% / 2.1038% | 1.2509% / 1.2476% | 1.5995% / 1.5942% | 4.1846% |
+| **Ridge (α = 1)** | 2.1076% / 2.1077% | 1.2481% / 1.2448% | 1.5999% / 1.5946% | 4.2230% |
+| **Ridge (α = 10)** | 2.1036% / 2.1038% | 1.2509% / 1.2476% | 1.5995% / 1.5942% | 4.1846% |
 | **MAPE-Weighted LAD** | 2.1540% / 2.1539% | 1.2612% / 1.2589% | 1.6485% / 1.6361% | 4.6227% |
-| **Huber ($\alpha = 1$)** | 2.1123% / 2.1125% | 1.3298% / 1.3265% | 1.6027% / 1.5899% | 4.0720% |
+| **Huber (α = 1)** | 2.1123% / 2.1125% | 1.3298% / 1.3265% | 1.6027% / 1.5899% | 4.0720% |
 | **Momentum-20 (Frozen)** | 2.0550% / 2.0553% | 1.2956% / 1.2920% | 1.5916% / 1.5814% | 3.6587% |
 | **Momentum-5 + Volatility-20 (Frozen)** | **1.8914% / 1.8918%** | **1.1798% / 1.1782%** | **1.4958% / 1.4879%** | **3.7565%** |
 
@@ -143,6 +144,7 @@ For exact environment reproducibility, `requirements-lock.txt` and `requirements
 
 ## Further Documentation
 
+- [Experiments Index (`experiments/jimmy/README.md`)](experiments/jimmy/README.md) — Guided map of all 28 research runs
 - [Project Research Index (`PROJECT_STATE.md`)](PROJECT_STATE.md)
 - [Agent 2 Package Documentation (`src/agent2/README.md`)](src/agent2/README.md)
 - [Agent 3 Package Documentation (`src/agent3/README.md`)](src/agent3/README.md)
