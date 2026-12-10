@@ -1,8 +1,8 @@
 # Agentic S&P 500 Forecasting System
 
-A modular, audit-grade multi-agent quantitative forecasting system developed for **UCL IFTE0007** (*MSc Banking and Digital Finance*). The system enforces strict separation of concerns across **data acquisition**, **quantitative research & walk-forward backtesting**, and **frozen-model inference**, with cryptographic (SHA-256) provenance, explicit anti-leakage cutoffs, and offline-reproducible evidence bundles.
+A modular, audit-grade multi-agent quantitative forecasting system developed for **UCL** (*MSc Banking and Digital Finance*). The system enforces strict separation of concerns across **data acquisition**, **quantitative research & walk-forward backtesting**, and **frozen-model inference**, with cryptographic (SHA-256) provenance, explicit anti-leakage cutoffs, and offline-reproducible evidence bundles.
 
-> Developed solely by **Jimmy Tran** as coursework for UCL IFTE0007 (MSc Banking and Digital Finance).
+> Developed solely by **Jimmy Tran** as coursework for UCL (MSc Banking and Digital Finance).
 
 ---
 
