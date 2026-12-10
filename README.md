@@ -2,7 +2,7 @@
 
 A modular, audit-grade multi-agent quantitative forecasting system developed for **UCL IFTE0007** (*MSc Banking and Digital Finance*). The system enforces strict separation of concerns across **data acquisition**, **quantitative research & walk-forward backtesting**, and **frozen-model inference**, with cryptographic (SHA-256) provenance, explicit anti-leakage cutoffs, and offline-reproducible evidence bundles.
 
-> **Coursework & Attribution Note:** Built as a UCL IFTE0007 group coursework project. **Jimmy Tran** designed and implemented **Agent 2** (quantitative research & backtesting engine), **Agent 3** (frozen-model execution operator), the **Methods Library**, and the **S&P 500 empirical research suite** (`src/contributors/jimmy/`, `experiments/jimmy/`). **Jimmy Tran** also solely designed and implemented **Agent 1** (financial data acquisition layer).
+> Developed solely by **Jimmy Tran** as coursework for UCL IFTE0007 (MSc Banking and Digital Finance).
 
 ---
 
@@ -34,15 +34,15 @@ The pipeline separates data ingestion, model discovery, and live execution into 
 ### Component Breakdown
 
 - **Agent 1 — Financial Data Research (`src/agent1/`, `tests/agent1/`)**
-  - Authored solely by **Jimmy Tran**. Retrieves daily market series from **Yahoo Finance** (`^GSPC`, `^VIX`), **FRED** (`DGS10` 10-year Treasury yield), and optional **LSEG Workspace** desktop.
+  - Retrieves daily market series from **Yahoo Finance** (`^GSPC`, `^VIX`), **FRED** (`DGS10` 10-year Treasury yield), and optional **LSEG Workspace** desktop.
   - Enforces explicit cutoff timestamps (`--cutoff`) and FRED real-time vintages (`--vintage`), checks calendar gaps against the `XNYS` exchange calendar, and writes immutable versioned snapshots (`data.csv`, `manifest.json`, `quality.json`).
 - **Agent 2 — Quantitative Research & Backtesting (`src/agent2/`, `tests/agent2/`, `methods_library/`)**
-  - Authored by **Jimmy Tran**. Owns strictly causal factor construction, chronological expanding/rolling walk-forward evaluation, maturity guards (excluding unmatured targets before each Friday 12:00 UTC origin), and bounded model comparisons (No-Change, OLS, Ridge).
+  - Owns strictly causal factor construction, chronological expanding/rolling walk-forward evaluation, maturity guards (excluding unmatured targets before each Friday 12:00 UTC origin), and bounded model comparisons (No-Change, OLS, Ridge).
   - Includes a curated 18-reference [Methods Library](methods_library/README.md) separating literature review status from implemented code.
 - **Agent 3 — Approved Frozen-Model Operator (`src/agent3/`, `tests/agent3/`)**
-  - Authored by **Jimmy Tran**. Consumes an externally approved frozen Agent 2 state plus hash-verified Agent 1 inference inputs to generate an immutable point forecast, benchmark comparison, independent arithmetic verification, and full reproduction bundle. Never retrains or selects models.
+  - Consumes an externally approved frozen Agent 2 state plus hash-verified Agent 1 inference inputs to generate an immutable point forecast, benchmark comparison, independent arithmetic verification, and full reproduction bundle. Never retrains or selects models.
 - **S&P 500 Empirical Research Suite (`src/contributors/jimmy/`, `experiments/jimmy/`)**
-  - Authored by **Jimmy Tran**. Contains 28 documented experiment records (`r01`–`r28`) investigating chronological 60/20/20 splits, factor policies, tail-risk diagnostics, recency-weighted Ridge, robust losses (MAPE-weighted LAD and Huber), minute-proxy vs. daily source effects (`r19`), prospective forecasting schedules, and offline submission evidence packaging (`submission/`).
+  - Contains 28 documented experiment records (`r01`–`r28`) investigating chronological 60/20/20 splits, factor policies, tail-risk diagnostics, recency-weighted Ridge, robust losses (MAPE-weighted LAD and Huber), minute-proxy vs. daily source effects (`r19`), prospective forecasting schedules, and offline submission evidence packaging (`submission/`).
 
 ---
 
