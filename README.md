@@ -2,7 +2,7 @@
 
 A modular, audit-grade multi-agent quantitative forecasting system developed for **UCL IFTE0007** (*MSc Banking and Digital Finance*). The system enforces strict separation of concerns across **data acquisition**, **quantitative research & walk-forward backtesting**, and **frozen-model inference**, with cryptographic (SHA-256) provenance, explicit anti-leakage cutoffs, and offline-reproducible evidence bundles.
 
-> **Coursework & Attribution Note:** Built as a UCL IFTE0007 group coursework project. **Jimmy Tran** designed and implemented **Agent 2** (quantitative research & backtesting engine), **Agent 3** (frozen-model execution operator), the **Methods Library**, and the **S&P 500 empirical research suite** (`src/contributors/jimmy/`, `experiments/jimmy/`). **Agent 1** (financial data acquisition layer) was implemented by a group teammate (anonymized here as `Teammate (Agent 1)` for privacy).
+> **Coursework & Attribution Note:** Built as a UCL IFTE0007 group coursework project. **Jimmy Tran** designed and implemented **Agent 2** (quantitative research & backtesting engine), **Agent 3** (frozen-model execution operator), the **Methods Library**, and the **S&P 500 empirical research suite** (`src/contributors/jimmy/`, `experiments/jimmy/`). **Jimmy Tran** also solely designed and implemented **Agent 1** (financial data acquisition layer).
 
 ---
 
@@ -34,7 +34,7 @@ The pipeline separates data ingestion, model discovery, and live execution into 
 ### Component Breakdown
 
 - **Agent 1 — Financial Data Research (`src/agent1/`, `tests/agent1/`)**
-  - Retrieves daily market series from **Yahoo Finance** (`^GSPC`, `^VIX`), **FRED** (`DGS10` 10-year Treasury yield), and optional **LSEG Workspace** desktop.
+  - Authored solely by **Jimmy Tran**. Retrieves daily market series from **Yahoo Finance** (`^GSPC`, `^VIX`), **FRED** (`DGS10` 10-year Treasury yield), and optional **LSEG Workspace** desktop.
   - Enforces explicit cutoff timestamps (`--cutoff`) and FRED real-time vintages (`--vintage`), checks calendar gaps against the `XNYS` exchange calendar, and writes immutable versioned snapshots (`data.csv`, `manifest.json`, `quality.json`).
 - **Agent 2 — Quantitative Research & Backtesting (`src/agent2/`, `tests/agent2/`, `methods_library/`)**
   - Authored by **Jimmy Tran**. Owns strictly causal factor construction, chronological expanding/rolling walk-forward evaluation, maturity guards (excluding unmatured targets before each Friday 12:00 UTC origin), and bounded model comparisons (No-Change, OLS, Ridge).
@@ -85,7 +85,7 @@ src/
   agent3/                # Agent 3: Frozen-model execution & verification operator
   contributors/
     jimmy/               # Jimmy Tran's S&P 500 empirical studies, audits & packaging scripts
-    teammate_agent1/     # Anonymized teammate's Agent 1 calendar audit & fixtures
+    teammate_agent1/     # Jimmy Tran's Agent 1 calendar audit & fixtures
 tests/
   agent1/                # Offline unit & schema/cutoff tests for Agent 1
   agent2/                # Offline unit, anti-leakage & S&P 500 study tests for Agent 2
