@@ -1,0 +1,53 @@
+{
+  "id": "V003",
+  "name": "Paired point-forecast accuracy",
+  "family": "backtesting",
+  "version": "1.0.0",
+  "updated": "2026-10-26",
+  "problems": "Transparent short-horizon price-index forecast research and independent comparison",
+  "mathematical_specification": "MAPE=100*mean(abs(pred-actual)/actual); MAE=mean(abs(error)); RMSE=sqrt(mean(error^2))",
+  "assumptions": [
+    "Positive actual price levels; specified loss is relevant"
+  ],
+  "data_types": "Positive daily price levels; optional explicitly timestamped economic factors",
+  "horizons": "Configured forecast origins and target dates; no universal optimum",
+  "useful_when": "A bounded, interpretable comparison is required",
+  "failure_conditions": [
+    "MAPE fails at zero and is unsuitable for near-zero returns; no significance inferred"
+  ],
+  "required_data": "Fixed Agent 1 training-only CSV and manifest, hashes, units, calendar and availability policy",
+  "estimation": "Common forecast origins and identical target definitions",
+  "hyperparameters": "ridge alpha; rolling window; factor lookback; retrain frequency, fixed before evaluation",
+  "validation": "Chronological expanding/rolling origins; benchmark; planned sensitivity; no protected data",
+  "leakage_risks": [
+    "Unmatured outcomes",
+    "Future preprocessing",
+    "Friday close before noon cutoff",
+    "Revised macro history"
+  ],
+  "compute": "Small CPU/NumPy calculation; no GPU or AI account",
+  "interpretability": "Explicit factor units, coefficients and paired errors",
+  "references": [
+    "REF-001",
+    "REF-018"
+  ],
+  "verified_sections": "Online chapter 5, 5.8 point forecast accuracy; REF-018 abstract only",
+  "implementation_reference": null,
+  "implementation": {
+    "status": "tested",
+    "entry": "metrics"
+  },
+  "review": {
+    "status": "initial_source_grounded",
+    "prepared_by": "Jimmy with Codex",
+    "human_reviewer": null,
+    "group_approved": false,
+    "note": "Initial scoped implementation guidance; publication is not scientific endorsement"
+  },
+  "history": [
+    {
+      "version": "1.0.0",
+      "change": "Initial source-grounded card; unreviewed books explicitly distinguished"
+    }
+  ]
+}

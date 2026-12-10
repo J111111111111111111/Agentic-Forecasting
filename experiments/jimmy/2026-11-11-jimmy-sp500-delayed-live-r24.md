@@ -1,0 +1,11 @@
+# Jimmy — delayed 10 November session forecast (r24)
+
+At the user's request, issued forecasts at actual 11 November 2026 00:26:35.825896 UTC using the latest completed 10 November session (7520.93017578125 index points). This precedes the next exchange open. The earlier calendar-date block was an implementation limitation, not a requirement to wait another day.
+
+New local entry point `src/contributors/jimmy/jimmy_sp500_delayed_live.py` validates frozen setup and original scheduled script hashes, checks the close-plus-one-hour/next-open window and prevents duplicate baseline-session issuance. It reuses the inspected original live function with only explicit baseline session selection changed; actual acquisition, fit cutoff and issue clock remain real. Original frozen code is unchanged. Model settings unchanged, latest matured-label refits. Command: `python -W ignore::DeprecationWarning -m src.contributors.jimmy.jimmy_sp500_delayed_live --session 2026-11-10`.
+
+Initial sandbox acquisition failed; one permitted network retry succeeded. Evidence: ignored local `data/prospective/jimmy/sp500-daily-research-v1/runs/20261111T002623Z/forecast.json` and `observed_outcomes.json`. CSV SHA256 bc92ba9263f1f73ad8f40b9d9fa7f52be47fbcf7d4ed2d46c72c42e39046173a. Twelve delayed prospective forecasts target 11/17 November closes, with no holiday adjustment. Previously issued 9 November next-day forecasts matured on 10 November; APE 0.39–0.48%. Original prediction records preserved.
+
+Validation: five existing prospective/reconstruction tests passed; deprecation warnings retained. Runtime checks validated source hash/quality, exact latest baseline, finite positive estimates and frozen setup integrity. The new entry point retains after-midnight eligibility without backdating. No historical evaluation repeated or protected test files opened.
+
+Authorised shared log updated with two forecast tables, six outcome rows and linked correction/audit IDs; connector readback verified and local receipt retained. Earlier pending failure event is superseded by this successful issuance. No GitHub publication. Publication/revision uncertainty remains unverified; receipt times do not establish historical availability. Next: score targets after close; 17 November outcomes remain post-cutoff follow-up excluded from coursework inputs. No final model decision.

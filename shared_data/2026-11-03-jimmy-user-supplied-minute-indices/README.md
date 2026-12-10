@@ -1,0 +1,9 @@
+# User-supplied S&P 500 and Nasdaq 100 minute archive
+
+Added by Jimmy on 3 November 2026 at the user's request. `1分钟.zip` is an unchanged copy of the supplied archive; the name means “1 minute”. No data was newly retrieved from a provider. The original provider, redistribution terms, timezone and historical publication/revision evidence are unknown.
+
+The outer archive contains 712 daily ZIPs with filename dates 2 January 2024–2 November 2026. Sampled daily archives contain `SPX.csv` (S&P 500 price index) and `NDX.csv` (Nasdaq 100 price index). The filename range is not a completeness certification. Chinese headers in the inspected samples correspond to timestamp, code, name, open, close, high, low, volume, percentage change and percentage range. Sample volume is zero; do not assume usable trading-volume data. Timezone appears compatible with China time in the sample but remains unverified. Last recorded minute is not certified as the official daily close.
+
+Archive size: 14,092,799 bytes. SHA-256: `2cbb8f3cd9c2ac904a9166d066d41c0b127a6babe45d85e67b1e140c46c99ed5`. Copy size and digest matched the source. See `inventory.json` for the bounded inspection record. Original compressed structure, including nested archives and metadata, is preserved; no extraction, reformatting or imputation was performed.
+
+This is source material for review, not an approved forecasting input or verified point-in-time dataset. It does not change the existing 60/20/20 partitions, experiments or live models. Before modelling, establish provenance/timezone, check calendar coverage, duplicates and session boundaries, and compare closing values with an independent same-index source. Any new experimental partition must be declared separately; previously exposed periods cannot become unseen holdouts by relabelling them.

@@ -1,0 +1,25 @@
+{
+  "contributor": "jimmy",
+  "added_on": "2026-11-03",
+  "filename": "1分钟.zip",
+  "bytes": 14092799,
+  "sha256": "2cbb8f3cd9c2ac904a9166d066d41c0b127a6babe45d85e67b1e140c46c99ed5",
+  "source_type": "user-supplied archive; original provider unknown",
+  "sampled_instruments": {
+    "SPX": "S&P 500 price index",
+    "NDX": "Nasdaq 100 price index"
+  },
+  "claimed_frequency": "one minute, based on filenames and sampled rows",
+  "daily_archive_count": 712,
+  "filename_date_range": [
+    "2024-01-02",
+    "2026-11-02"
+  ],
+  "coverage_status": "filename range, not a verified complete trading calendar",
+  "timezone": "unverified",
+  "publication_timing": "unverified",
+  "historical_revisions": "unverified",
+  "model_input_authorised": false,
+  "existing_training_validation_test_partitions_changed": false,
+  "original_bytes_preserved": true
+}

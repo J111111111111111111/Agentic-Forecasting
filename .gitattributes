@@ -1,0 +1,3 @@
+# Preserve snapshot bytes across Windows/Linux clones so provenance hashes match.
+shared_data/**/*.csv -text whitespace=cr-at-eol
+shared_data/**/*.raw -text whitespace=cr-at-eol

@@ -1,0 +1,99 @@
+{
+  "author": "Jimmy",
+  "accessed_date": "2026-11-02",
+  "scope": "S&P one-week method discovery only; no final choice or new fit",
+  "sources": [
+    {
+      "id": "S01",
+      "author": "scikit-learn developers",
+      "title": "QuantileRegressor",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.QuantileRegressor.html",
+      "review_status": "relevant_sections_inspected",
+      "topics_inspected": "q=0.5 median, pinball loss, L1 penalty, sample_weight",
+      "limitations": "Ordinary quantile loss is not MAPE; proposed weights are our derived adaptation",
+      "primary_source": true
+    },
+    {
+      "id": "S02",
+      "author": "scikit-learn developers",
+      "title": "HuberRegressor",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.HuberRegressor.html",
+      "review_status": "relevant_sections_inspected",
+      "topics_inspected": "Robust residual loss, epsilon, scale, L2 penalty",
+      "limitations": "Robust fitting is not a guarantee of smaller future extreme errors",
+      "primary_source": true
+    },
+    {
+      "id": "S03",
+      "author": "statsmodels developers",
+      "title": "ARIMA API",
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html",
+      "review_status": "relevant_sections_inspected",
+      "topics_inspected": "ARIMA orders, autoregression, exogenous regressors",
+      "limitations": "No evidence of performance on our exact forecast; future exogenous variables need a valid availability design",
+      "primary_source": true
+    },
+    {
+      "id": "S04",
+      "author": "Hyndman and Athanasopoulos",
+      "title": "Forecasting: Principles and Practice, ARIMA chapter",
+      "url": "https://otexts.com/fpp3/arima.html",
+      "review_status": "relevant_sections_inspected",
+      "topics_inspected": "Random walk, differencing, low-order ARIMA interpretation",
+      "limitations": "Relevant sections only; textbook examples are not S&P validation",
+      "primary_source": true
+    },
+    {
+      "id": "S05",
+      "author": "scikit-learn developers",
+      "title": "GradientBoostingRegressor",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html",
+      "review_status": "relevant_sections_inspected",
+      "topics_inspected": "Additive trees, loss choices, tree complexity and early-stopping validation fraction",
+      "limitations": "Small weekly samples and nonchronological tuning pose risks; capability is not forecasting skill",
+      "primary_source": true
+    },
+    {
+      "id": "S06",
+      "author": "Hyndman and Athanasopoulos",
+      "title": "Forecasting: Principles and Practice, forecaster toolbox",
+      "url": "https://otexts.com/fpp3/toolbox.html#some-simple-forecasting-methods",
+      "review_status": "relevant_sections_inspected",
+      "topics_inspected": "Naive and drift definitions, stock-price example and chronological evaluation",
+      "limitations": "Level drift differs from constant horizon-return drift; book not read in full",
+      "primary_source": true
+    },
+    {
+      "id": "S07",
+      "author": "Hyndman and Athanasopoulos",
+      "title": "Forecasting: Principles and Practice, forecast combinations",
+      "url": "https://otexts.com/fpp3/practical.html#forecast-combinations",
+      "review_status": "relevant_sections_inspected",
+      "topics_inspected": "Forecast averaging concept",
+      "limitations": "No universal improvement; already tried Ridge/no-change halfway adjustment",
+      "primary_source": true
+    },
+    {
+      "id": "T01",
+      "author": "Teammate (Agent 1)",
+      "title": "Weekly MAPE-fitted drift research note",
+      "url": "https://github.com/J111111111111111111/Agentic-Forecasting/blob/65d3e69990e96707c38a3c257960ee12ae512265/experiments/teammate_agent1/2026-11-01-teammate-agent1-sp500-mape-drift-r03.md",
+      "review_status": "team_note_or_driver_inspected",
+      "topics_inspected": "Full short experiment note read; scope and limitations attributed",
+      "limitations": "Underlying raw/frozen inputs and full output bundle not retrieved or replicated; no independent results ranking",
+      "primary_source": true
+    },
+    {
+      "id": "T02",
+      "author": "Teammate (Agent 1)",
+      "title": "MAPE-fitted drift driver",
+      "url": "https://github.com/J111111111111111111/Agentic-Forecasting/blob/65d3e69990e96707c38a3c257960ee12ae512265/src/contributors/teammate_agent1/teammate_agent1_sp500_mape_drift.py",
+      "review_status": "team_note_or_driver_inspected",
+      "topics_inspected": "Driver read: matured-label filtering, weighted median, loss assertion, seeded paired bootstrap",
+      "limitations": "Inspected code only, no execution; original outputs absent from this review",
+      "primary_source": true
+    }
+  ],
+  "original_derivation": "For simple return y=A/B-1, APE=100*abs(f(x)-y)/(1+y); train weighted absolute regression on matured labels with weights 1/(1+y), excluding regularisation from exact empirical-loss equivalence.",
+  "notes": "Direct source links and original notes only; no full copyrighted texts or raw private inputs. Online docs versions do not assert local library compatibility."
+}

@@ -1,0 +1,28 @@
+{
+  "request_id": "EXP-001-training-inputs",
+  "author": "Jimmy",
+  "status": "pending_human_submission",
+  "market": "S&P 500 candidate",
+  "variable": "Official S&P 500 price-index daily close, not ETF or total return",
+  "preferred_provider": "Existing authorised Agent 1 Yahoo ^GSPC snapshot; official cross-check if available",
+  "start": null,
+  "end": null,
+  "partition": "training_only",
+  "fields": [
+    "date",
+    "value",
+    "unit",
+    "source",
+    "available_at",
+    "availability_status"
+  ],
+  "required_artifacts": [
+    "Training-only data.csv",
+    "manifest.json with CSV SHA-256 and observation bounds",
+    "quality.json",
+    "permitted raw snapshot/provenance"
+  ],
+  "publication_requirement": "Historical availability timestamps and revision/vintage evidence; otherwise exploratory only",
+  "reason": "Five-session momentum versus no-change with Friday noon UTC origins and next-Friday close targets",
+  "instructions": "Do not read validation/test periods or Model 2 downloads. Obtain explicit authorised training dates before acquisition."
+}

@@ -1,0 +1,16 @@
+{
+  "author": "Jimmy",
+  "run_id": "r18",
+  "script_sha256": "f85bfee2bb1ae8f57a66c5eed54b9a27f39a5783e9d0b4c600135d7374b8f3e8",
+  "artifacts_sha256": {
+    "checksums.json": "c9fb352c061ee97d453fb8ad53e07dd9651f1c8346e1dba57c0d98dc3806f1a5",
+    "independent_checks.json": "d8e840cab107ea935b06570009f55b85d56b8fc58374757e69c7cd24e61c3bff",
+    "per_day_comparison.csv": "22d9a1c243ad03204ceebf525c12a85fb1ea6a455afa62525132df5abf9238ca",
+    "shared-log-receipt.json": "f19a1f90f25f762cca9f642bed8b8cbf15ea8796bb07dc47e59ef9feff469c84",
+    "summary.json": "b23dc5b4a6833e038f3917c9fe95f63eca7512a03ee7449737eb599b38651fc2"
+  },
+  "protected_partition_files_opened": false,
+  "existing_shared_daily_source_overlap_inspected": true,
+  "models_or_partitions_changed": false,
+  "publication": "authorised model-log summary only; technical artifacts remain local"
+}

@@ -1,0 +1,172 @@
+{
+  "dataset_id": "sp500_price",
+  "spec": {
+    "provider": "yahoo",
+    "symbol": "^GSPC",
+    "frequency": "daily",
+    "unit": "index_points",
+    "field": "Close",
+    "calendar": "XNYS"
+  },
+  "request": {
+    "identifier": "^GSPC",
+    "start": "2010-01-01",
+    "end": "2026-10-25",
+    "vintage": null,
+    "fields": [
+      "Close"
+    ]
+  },
+  "retrieved_at": "2026-10-25T13:30:05.175227+00:00",
+  "observation_start": "2010-01-04",
+  "observation_end": "2026-10-23",
+  "last_observation": {
+    "Open": 7637.18017578125,
+    "High": 7660.14990234375,
+    "Low": 7612.06982421875,
+    "Close": 7623.68017578125,
+    "Adj Close": 7623.68017578125,
+    "Volume": 5062330000,
+    "Dividends": 0.0,
+    "Stock Splits": 0.0,
+    "date": "2026-10-23",
+    "value": 7623.68017578125,
+    "dataset_id": "sp500_price",
+    "source": "yahoo",
+    "unit": "index_points",
+    "available_at": "",
+    "availability_status": "unknown"
+  },
+  "publication_timestamp": null,
+  "source": {
+    "source_url": "https://finance.yahoo.com/quote/^GSPC/history/",
+    "publication_timestamp": null,
+    "vintage": null,
+    "market_metadata": {
+      "currency": "USD",
+      "symbol": "^GSPC",
+      "exchangeName": "SNP",
+      "fullExchangeName": "SNP",
+      "instrumentType": "INDEX",
+      "firstTradeDate": -1325583000,
+      "regularMarketTime": 1792787901,
+      "hasPrePostMarketData": false,
+      "gmtoffset": -14400,
+      "timezone": "EDT",
+      "exchangeTimezoneName": "America/New_York",
+      "regularMarketPrice": 7623.68,
+      "regularMarketChangePercent": -0.519,
+      "fulldayPrice": 7623.68,
+      "fulldayChange": -39.75,
+      "fulldayChangePercent": -0.519,
+      "fiftyTwoWeekHigh": 7844.52,
+      "fiftyTwoWeekLow": 6316.91,
+      "regularMarketDayHigh": 7660.15,
+      "regularMarketDayLow": 7612.07,
+      "regularMarketVolume": 2749563000,
+      "longName": "S&P 500",
+      "shortName": "S&P 500",
+      "chartPreviousClose": 7659.44,
+      "previousClose": 7663.43,
+      "scale": 3,
+      "priceHint": 2,
+      "currentTradingPeriod": {
+        "pre": {
+          "timezone": "EDT",
+          "end": 1792762200,
+          "start": 1792742400,
+          "gmtoffset": -14400
+        },
+        "regular": {
+          "timezone": "EDT",
+          "end": 1792785600,
+          "start": 1792762200,
+          "gmtoffset": -14400
+        },
+        "post": {
+          "timezone": "EDT",
+          "end": 1792800000,
+          "start": 1792785600,
+          "gmtoffset": -14400
+        }
+      },
+      "tradingPeriods": "                                                end                     start\nDate                                                                         \n2026-10-19 00:00:00-04:00 2026-10-19 16:00:00-04:00 2026-10-19 09:30:00-04:00\n2026-10-20 00:00:00-04:00 2026-10-20 16:00:00-04:00 2026-10-20 09:30:00-04:00\n2026-10-21 00:00:00-04:00 2026-10-21 16:00:00-04:00 2026-10-21 09:30:00-04:00\n2026-10-22 00:00:00-04:00 2026-10-22 16:00:00-04:00 2026-10-22 09:30:00-04:00\n2026-10-23 00:00:00-04:00 2026-10-23 16:00:00-04:00 2026-10-23 09:30:00-04:00",
+      "dataGranularity": "1h",
+      "range": "5d",
+      "validRanges": [
+        "1d",
+        "5d",
+        "1mo",
+        "3mo",
+        "6mo",
+        "1y",
+        "2y",
+        "5y",
+        "10y",
+        "ytd",
+        "max"
+      ]
+    },
+    "warnings": [
+      "Yahoo is unofficial; completeness and historical availability are unverified.",
+      "Raw snapshot is yfinance output, not the original HTTP response.",
+      "Unadjusted OHLC retained; Adj Close can be revised for corporate actions."
+    ]
+  },
+  "cutoff": {
+    "cutoff": null,
+    "excluded": [],
+    "unknown": 4228,
+    "verified_point_in_time": false
+  },
+  "raw_sha256": "f02ef3bc8061a6ee3d50ef759de698181ec31acf5042e40d769e1bae1f3b9423",
+  "quality": {
+    "rows": 4228,
+    "issues": {
+      "duplicates": [],
+      "incorrect_order": false,
+      "missing_values": [],
+      "nonfinite_values": [],
+      "nonnumeric_values": [],
+      "outside_range": [],
+      "unit_inconsistency": false,
+      "frequency_mismatch": false,
+      "unexpected_gaps": [],
+      "suspicious_jumps": [],
+      "invalid_values": []
+    },
+    "warnings": [
+      "Jump threshold is a review heuristic; observations are retained."
+    ],
+    "calendar": {
+      "verified": true,
+      "missing_on_non_session_days": [],
+      "observations_on_non_session_days": []
+    },
+    "requires_review": true,
+    "cutoff": {
+      "cutoff": null,
+      "excluded": [],
+      "unknown": 4228,
+      "verified_point_in_time": false
+    },
+    "scope": "Incoming provider response before cutoff; cutoff report covers merged output."
+  },
+  "transformations": [
+    "Dates normalised to YYYY-MM-DD; numeric missing values stored as empty CSV cells.",
+    "value selects Close; source OHLC fields retained; no imputation."
+  ],
+  "dependency_versions": {
+    "pandas": "2.3.3",
+    "requests": "2.34.2",
+    "yfinance": "0.2.66",
+    "exchange-calendars": "4.13.2",
+    "lseg-data": "2.1.1"
+  },
+  "update": null,
+  "parent_run": null,
+  "run": "20261025T133005_eee33c84de1c",
+  "raw_path": "source.raw",
+  "csv_sha256": "e8322aea157372772543ed82d4bfd52b8a67ba334b992fe4dd96effe7a96e667",
+  "shared_snapshot_note": "Raw path made relative to this manifest for portability; CSV and raw bytes unchanged."
+}

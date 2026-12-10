@@ -1,0 +1,7 @@
+{
+  "symbol": "^GSPC",
+  "output_root": "data/yahoo_sp500_1min",
+  "github_repository": "Teammate (Agent 1)/Agentic-Forecasting",
+  "github_branch": "data/yahoo-sp500-minute",
+  "drive_folder_id": "REPLACE_WITH_RAW_DESTINATION_FOLDER_ID"
+}

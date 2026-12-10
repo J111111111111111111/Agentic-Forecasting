@@ -1,0 +1,88 @@
+{
+  "id": "EXP-001-r01",
+  "author": "Jimmy",
+  "contributor": "jimmy",
+  "status": "experimental",
+  "hypothesis": "Does five-session S&P 500 momentum improve next-Friday close forecasts?",
+  "rationale": "Compare hypothetical short-run persistence against an unchanged-price benchmark",
+  "alternatives": [
+    "OLS and Ridge compared against no-change; complex models documented only"
+  ],
+  "limitations": [
+    "Authorised training date bounds and a separate snapshot are required",
+    "Current history is not verified point-in-time",
+    "No empirical run has occurred"
+  ],
+  "methods": [
+    "M001",
+    "M002",
+    "M003",
+    "V001",
+    "V002",
+    "V003"
+  ],
+  "seed": 42,
+  "access": {
+    "partition": "training",
+    "authorised": false,
+    "start": null,
+    "end": null
+  },
+  "timing": "strict",
+  "datasets": {
+    "price": {
+      "csv": "INPUT_REQUIRED.training.csv",
+      "manifest": "INPUT_REQUIRED.manifest.json",
+      "sha256": "REQUIRED",
+      "manifest_sha256": "REQUIRED",
+      "dataset_id": "sp500_price",
+      "unit": "index_points",
+      "calendar": "XNYS",
+      "positive": true,
+      "availability_evidence": null,
+      "vintage_evidence": null
+    }
+  },
+  "price_dataset": "price",
+  "market": {
+    "name": "S&P 500 candidate",
+    "calendar": "XNYS"
+  },
+  "origins": [],
+  "horizon_days": 7,
+  "factors": [
+    {
+      "kind": "momentum",
+      "dataset": "price",
+      "lookback": 5,
+      "formula": "P_last/P_5_sessions_before-1",
+      "unit": "fraction",
+      "lag_observations": 0,
+      "mechanism": "Hypothetical persistence of price movements",
+      "expected_sign": "Uncertain",
+      "failure_reason": "Short-horizon reversal or noise",
+      "max_staleness_days": 7
+    }
+  ],
+  "models": [
+    {
+      "name": "no_change"
+    },
+    {
+      "name": "ols"
+    },
+    {
+      "name": "ridge",
+      "alpha": 1.0
+    }
+  ],
+  "training": {
+    "kind": "expanding",
+    "min_origins": 20
+  },
+  "retrain_every": 1,
+  "evaluation": {
+    "start": null,
+    "end": null
+  }
+}

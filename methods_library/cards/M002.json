@@ -1,0 +1,52 @@
+{
+  "id": "M002",
+  "name": "OLS return regression",
+  "family": "forecasting",
+  "version": "1.0.0",
+  "updated": "2026-10-26",
+  "problems": "Transparent short-horizon price-index forecast research and independent comparison",
+  "mathematical_specification": "r(target)=beta0+X(origin) beta+error; P_hat=P_base*(1+r_hat)",
+  "assumptions": [
+    "Conditional mean is approximately linear; parameters stable enough locally"
+  ],
+  "data_types": "Positive daily price levels; optional explicitly timestamped economic factors",
+  "horizons": "Configured forecast origins and target dates; no universal optimum",
+  "useful_when": "A bounded, interpretable comparison is required",
+  "failure_conditions": [
+    "Spurious levels regressions avoided by modelling returns; residual dependence still matters"
+  ],
+  "required_data": "Fixed Agent 1 training-only CSV and manifest, hashes, units, calendar and availability policy",
+  "estimation": "Minimise sum squared return errors; SVD least squares",
+  "hyperparameters": "ridge alpha; rolling window; factor lookback; retrain frequency, fixed before evaluation",
+  "validation": "Chronological expanding/rolling origins; benchmark; planned sensitivity; no protected data",
+  "leakage_risks": [
+    "Unmatured outcomes",
+    "Future preprocessing",
+    "Friday close before noon cutoff",
+    "Revised macro history"
+  ],
+  "compute": "Small CPU/NumPy calculation; no GPU or AI account",
+  "interpretability": "Explicit factor units, coefficients and paired errors",
+  "references": [
+    "REF-001"
+  ],
+  "verified_sections": "Online chapter 7, 7.1-7.3 and 7.9",
+  "implementation_reference": null,
+  "implementation": {
+    "status": "tested",
+    "entry": "ols"
+  },
+  "review": {
+    "status": "initial_source_grounded",
+    "prepared_by": "Jimmy with Codex",
+    "human_reviewer": null,
+    "group_approved": false,
+    "note": "Initial scoped implementation guidance; publication is not scientific endorsement"
+  },
+  "history": [
+    {
+      "version": "1.0.0",
+      "change": "Initial source-grounded card; unreviewed books explicitly distinguished"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "owner": "Jimmy",
+  "document_id": "1ND_qOWQAicnIymvr8_tjpUDB6hoF0ziLBKTiXrBvpnE",
+  "url": "[internal-link-redacted]",
+  "shared_parent": "1XrqidglA4b_hFFagb4T5rSdqQsqZ-eep",
+  "automation_id": "weekday-s-p-research-forecasts",
+  "scope": "Authorised living log: model findings, forecasts, actual closes and APE; no raw datasets or model selection",
+  "model_ids": [
+    "BENCH",
+    "RIDGE",
+    "LAD",
+    "HUBER",
+    "RW91",
+    "RW182"
+  ],
+  "update_policy": "Dated findings; original predictions retained; matched actual/error cells filled when matured; unique event IDs/source hashes; explicit corrections",
+  "created": "2026-11-02",
+  "layout_updated": "2026-11-03",
+  "tabs": {
+    "overview": "t.0",
+    "forecasts": "t.e9cr4b2objmr",
+    "model_comparisons": "t.tmm64q2nt6pu",
+    "history_sources": "t.ipkp7vwtjsbp",
+    "original_archive_read_only": "t.z15j2wtqkq56"
+  },
+  "forecast_layout": "Tables grouped by issued run, target and horizon; columns Model | Forecast | Actual | Error APE % | Status. Read current indexes before updates."
+}

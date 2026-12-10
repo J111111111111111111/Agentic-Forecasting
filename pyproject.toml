@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent1-financial-data"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<3", "requests>=2.32,<3", "yfinance>=0.2.66,<1", "exchange-calendars>=4.5,<5"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+lseg = ["lseg-data>=2.1.1,<3"]
+
+[project.scripts]
+agent1 = "src.agent1.cli:main"
+agent2 = "src.agent2.cli:main"
+agent3 = "src.agent3.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: optional live network tests"]

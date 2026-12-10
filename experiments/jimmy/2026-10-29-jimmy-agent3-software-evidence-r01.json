@@ -1,0 +1,89 @@
+{
+  "author": "Jimmy",
+  "date": "2026-10-29",
+  "kind": "synthetic_software_evidence_only",
+  "empirical_forecast": false,
+  "agent3_tests_passed": 47,
+  "published_package_suite": {
+    "command": "python -m pytest tests/agent1 tests/agent2/test_agent2.py tests/agent3 -q -rs",
+    "passed": 106,
+    "skipped": 12,
+    "warnings": 3203,
+    "skip_reasons": [
+      "3 live-provider tests disabled",
+      "9 optional LSEG checks missing httpx/lseg-data in offline environment"
+    ]
+  },
+  "demo_command": "python -m src.agent3.cli demo --output .tmp/agent3-demo-20261029-r02",
+  "integrity": {
+    "verified_files": 8
+  },
+  "reproduction": {
+    "reproduced": true,
+    "status": "synthetic_demo_only",
+    "point_forecast": 113.3
+  },
+  "forecast": {
+    "status": "synthetic_demo_only",
+    "model_id": "SYNTHETIC-FROZEN-001",
+    "spec_sha256": "0d9ad2f09e02a4597e54ef865be2e07e7ddef42547ce6ef1aa0fd2a056fc95f8",
+    "cutoff": "2019-05-03 12:00:00+00:00",
+    "target": "2019-05-10 20:00:00+00:00",
+    "point_forecast": 113.3,
+    "unit": "index_points",
+    "unchanged_price_benchmark": 110.0,
+    "expected_return": 0.03000000000000002,
+    "change_from_benchmark": 3.299999999999997,
+    "independent_decimal_forecast": "113.3000000000000019800",
+    "arithmetic_check_passed": true,
+    "base_event_time": "2019-05-02 20:00:00+00:00",
+    "base_available_at": "2019-05-02 20:30:00+00:00",
+    "features": [
+      {
+        "name": "momentum5",
+        "value": 0.10000000000000009,
+        "unit": "fraction",
+        "latest_available": "2019-05-02 20:30:00+00:00"
+      }
+    ],
+    "inputs": {
+      "price": {
+        "dataset_id": "synthetic_index",
+        "rows": 6,
+        "csv_sha256": "28a3a0d1dd25b4dc4205e77b0cfcc235f523212e896e0f8eaa795d45609180e2",
+        "manifest_sha256": "a48ad8a0a4df927a26c9f1db8edfbe6023121bafaf9f34f4a41bb66e40067fdc",
+        "last_event": "2019-05-02 20:00:00+00:00",
+        "last_available": "2019-05-02 20:30:00+00:00",
+        "availability_evidence": "Explicitly constructed synthetic publication clock",
+        "revision_evidence": "Artificial immutable fixture, not historical observations",
+        "caution": "Evidence assertions require human source review; timestamps cannot prove absence of revisions"
+      }
+    },
+    "human_submission_approved": false,
+    "market_selected_by_agent": false
+  },
+  "environment": {
+    "agent3_version": "0.1.0",
+    "python": "3.12.14",
+    "source_hashes": {
+      "agent2/data.py": "cd8b6d0c12fea37a31aa7fb81a7a99f00f0dfc7fc10bc9d5934d25ac63de42dc",
+      "agent2/factors.py": "99c7ecbe96cb52c12450a105d30415a2783f3b83b6b03c0e955c5578725839bf",
+      "agent2/library.py": "a8e171be3fdbc7f6fd5e4e2e33f50c4cdd0a97341497e777af847b2376a04c37",
+      "agent2/models.py": "f134ec248e189ba889ffc337e5557169a4746fce0658349cd2f9b1c6db65bdf6",
+      "agent3/__init__.py": "ea8c730666ec1fbfadcd24bb920a7323e0a16d58e7b072aa3086e01b4fc7b685",
+      "agent3/cli.py": "715e6e541699299c1f36521cd8ed3c11320ecbc4a25abb0070232c2378f1fc10",
+      "agent3/demo.py": "8660860e2530ed3cecee089715c9ae1ce882a777c97279fc03255be64e8b4163",
+      "agent3/operator.py": "ae9c4b003a7f43698b627388e6147790d1e3e71e2dbe2c7ad0bf429262f38346"
+    },
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "exchange-calendars": "4.13.2"
+    }
+  },
+  "notes": [
+    "All numerical values and approval records in this demo are artificial fixtures",
+    "No market/validation/test data, API credentials or unrelated local unpublished work used",
+    "No actual group approval, source publication verification or submitted forecast claimed"
+  ]
+}

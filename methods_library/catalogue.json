@@ -1,0 +1,1163 @@
+{
+  "version": "1.0.0",
+  "author": "Jimmy",
+  "scope": "Initial catalogue; not group-approved",
+  "references": [
+    {
+      "id": "REF-001",
+      "authors": "Hyndman, Rob J.; Athanasopoulos, George",
+      "year": 2021,
+      "title": "Forecasting: Principles and Practice",
+      "edition": "3rd",
+      "url": "https://otexts.com/fpp3/",
+      "doi": null,
+      "topics": [
+        "forecasting",
+        "benchmarks",
+        "regression",
+        "walk-forward"
+      ],
+      "access_status": "Partially reviewed",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Only designated online sections reviewed; not the entire book; online text updates",
+      "metadata_verification": "Author/publisher page inspected in build session; see sources/access_log.md",
+      "reviewed_sections": [
+        "Online chapter 5: sections 5.2, 5.8, 5.10",
+        "Online chapter 7: sections 7.1-7.3, 7.6, 7.9"
+      ]
+    },
+    {
+      "id": "REF-002",
+      "authors": "Shumway, Robert H.; Stoffer, David S.",
+      "year": 2025,
+      "title": "Time Series Analysis and Its Applications: With R Examples",
+      "edition": "5th",
+      "url": "https://link.springer.com/book/10.1007/978-3-031-70584-7",
+      "doi": "10.1007/978-3-031-70584-7",
+      "topics": [
+        "ARIMA",
+        "state space",
+        "Bayesian"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1007/978-3-031-70584-7",
+        "title": [
+          "Time Series Analysis and Its Applications"
+        ],
+        "author": [
+          {
+            "given": "Robert H.",
+            "family": "Shumway",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "David S.",
+            "family": "Stoffer",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "publisher": "Springer Nature Switzerland",
+        "container-title": [
+          "Springer Texts in Statistics"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null
+      }
+    },
+    {
+      "id": "REF-003",
+      "authors": "Brockwell, Peter J.; Davis, Richard A.",
+      "year": 2016,
+      "title": "Introduction to Time Series and Forecasting",
+      "edition": "3rd",
+      "url": "https://link.springer.com/book/10.1007/978-3-319-29854-2",
+      "doi": "10.1007/978-3-319-29854-2",
+      "topics": [
+        "ARMA",
+        "multivariate",
+        "stationarity"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1007/978-3-319-29854-2",
+        "title": [
+          "Introduction to Time Series and Forecasting"
+        ],
+        "author": [
+          {
+            "given": "Peter J.",
+            "family": "Brockwell",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Richard A.",
+            "family": "Davis",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2016
+            ]
+          ]
+        },
+        "publisher": "Springer International Publishing",
+        "container-title": [
+          "Springer Texts in Statistics"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null
+      }
+    },
+    {
+      "id": "REF-004",
+      "authors": "Hamilton, James D.",
+      "year": 1994,
+      "title": "Time Series Analysis",
+      "edition": null,
+      "url": "https://www.jstor.org/stable/j.ctv14jx6sm",
+      "doi": "10.2307/j.ctv14jx6sm",
+      "topics": [
+        "VAR",
+        "unit roots",
+        "regimes",
+        "Kalman"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.2307/j.ctv14jx6sm",
+        "title": [
+          "Time Series Analysis"
+        ],
+        "author": [
+          {
+            "given": "James D.",
+            "family": "Hamilton",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              9,
+              1
+            ]
+          ]
+        },
+        "publisher": "Princeton University Press",
+        "container-title": [],
+        "volume": null,
+        "issue": null,
+        "page": null
+      },
+      "edition_note": "1994 original; Crossref digital edition record is dated 2020"
+    },
+    {
+      "id": "REF-005",
+      "authors": "Tsay, Ruey S.",
+      "year": 2010,
+      "title": "Analysis of Financial Time Series",
+      "edition": "3rd",
+      "url": "https://www.wiley.com/en-gb/analysis-of-financial-time-series-3rd-edition-p-9780470644560",
+      "doi": "10.1002/9780470644560",
+      "topics": [
+        "financial returns",
+        "GARCH",
+        "nonlinear"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1002/9780470644560",
+        "title": [
+          "Analysis of Financial Time Series"
+        ],
+        "author": [
+          {
+            "given": "Ruey S.",
+            "family": "Tsay",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2010,
+              8,
+              2
+            ]
+          ]
+        },
+        "publisher": "Wiley",
+        "container-title": [
+          "Wiley Series in Probability and Statistics"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null
+      }
+    },
+    {
+      "id": "REF-006",
+      "authors": "Hyndman, Rob J.; Koehler, Anne B.; Ord, J. Keith; Snyder, Ralph D.",
+      "year": 2008,
+      "title": "Forecasting with Exponential Smoothing: The State Space Approach",
+      "edition": null,
+      "url": "https://otext.robjhyndman.com/expsmooth/",
+      "doi": "10.1007/978-3-540-71918-2",
+      "topics": [
+        "ETS",
+        "state space",
+        "intervals"
+      ],
+      "access_status": "Catalogued",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1007/978-3-540-71918-2",
+        "title": [
+          "Forecasting with Exponential Smoothing"
+        ],
+        "author": [
+          {
+            "given": "Rob",
+            "family": "Hyndman",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Anne",
+            "family": "Koehler",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Keith",
+            "family": "Ord",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ralph",
+            "family": "Snyder",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2008
+            ]
+          ]
+        },
+        "publisher": "Springer Berlin Heidelberg",
+        "container-title": [
+          "Springer Series in Statistics"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null
+      }
+    },
+    {
+      "id": "REF-007",
+      "authors": "James, Gareth; Witten, Daniela; Hastie, Trevor; Tibshirani, Robert; Taylor, Jonathan",
+      "year": 2023,
+      "title": "An Introduction to Statistical Learning: With Applications in Python",
+      "edition": null,
+      "url": "https://www.statlearning.com/",
+      "doi": "10.1007/978-3-031-38747-0",
+      "topics": [
+        "regression",
+        "regularisation",
+        "trees",
+        "ML"
+      ],
+      "access_status": "Catalogued",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1007/978-3-031-38747-0",
+        "title": [
+          "An Introduction to Statistical Learning"
+        ],
+        "author": [
+          {
+            "given": "Gareth",
+            "family": "James",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Daniela",
+            "family": "Witten",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Trevor",
+            "family": "Hastie",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Robert",
+            "family": "Tibshirani",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jonathan",
+            "family": "Taylor",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        },
+        "publisher": "Springer International Publishing",
+        "container-title": [
+          "Springer Texts in Statistics"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null
+      }
+    },
+    {
+      "id": "REF-008",
+      "authors": "Hastie, Trevor; Tibshirani, Robert; Friedman, Jerome",
+      "year": 2009,
+      "title": "The Elements of Statistical Learning",
+      "edition": "2nd",
+      "url": "https://hastie.su.domains/ElemStatLearn/",
+      "doi": "10.1007/978-0-387-84858-7",
+      "topics": [
+        "ridge",
+        "lasso",
+        "ensembles",
+        "PCA"
+      ],
+      "access_status": "Catalogued",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1007/978-0-387-84858-7",
+        "title": [
+          "The Elements of Statistical Learning"
+        ],
+        "author": [
+          {
+            "given": "Trevor",
+            "family": "Hastie",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Robert",
+            "family": "Tibshirani",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jerome",
+            "family": "Friedman",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2009
+            ]
+          ]
+        },
+        "publisher": "Springer New York",
+        "container-title": [
+          "Springer Series in Statistics"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null
+      }
+    },
+    {
+      "id": "REF-009",
+      "authors": "Goodfellow, Ian; Bengio, Yoshua; Courville, Aaron",
+      "year": 2016,
+      "title": "Deep Learning",
+      "edition": null,
+      "url": "https://www.deeplearningbook.org/",
+      "doi": null,
+      "topics": [
+        "neural networks",
+        "recurrent",
+        "regularisation"
+      ],
+      "access_status": "Catalogued",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Author/publisher page inspected in build session; see sources/access_log.md"
+    },
+    {
+      "id": "REF-010",
+      "authors": "Lopez de Prado, Marcos",
+      "year": 2018,
+      "title": "Advances in Financial Machine Learning",
+      "edition": null,
+      "url": "https://www.wiley.com/en-it/advances-in-financial-machine-learning-p-9781119482109",
+      "doi": null,
+      "topics": [
+        "purging",
+        "embargo",
+        "financial ML"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Wiley publisher title/author/2018/e-book ISBN verified; candidate DOI not verified",
+      "metadata_verification_error": "HTTPError",
+      "unverified_doi_candidate": "10.1002/9781119482086"
+    },
+    {
+      "id": "REF-011",
+      "authors": "Lopez de Prado, Marcos",
+      "year": 2020,
+      "title": "Machine Learning for Asset Managers",
+      "edition": null,
+      "url": "https://doi.org/10.1017/9781108883658",
+      "doi": "10.1017/9781108883658",
+      "topics": [
+        "portfolio ML",
+        "selection bias"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1017/9781108883658",
+        "title": [
+          "Machine Learning for Asset Managers"
+        ],
+        "author": [
+          {
+            "given": "Marcos M.",
+            "family": "López de Prado",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              4,
+              4
+            ]
+          ]
+        },
+        "publisher": "Cambridge University Press",
+        "container-title": [],
+        "volume": null,
+        "issue": null,
+        "page": null
+      }
+    },
+    {
+      "id": "REF-012",
+      "authors": "Breiman, Leo",
+      "year": 2001,
+      "title": "Random Forests",
+      "edition": null,
+      "url": "https://doi.org/10.1023/A:1010933404324",
+      "doi": "10.1023/A:1010933404324",
+      "topics": [
+        "random forests",
+        "ensemble"
+      ],
+      "access_status": "Catalogued",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1023/a:1010933404324",
+        "title": [
+          "Random Forests"
+        ],
+        "author": [
+          {
+            "given": "Leo",
+            "family": "Breiman",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2001,
+              10
+            ]
+          ]
+        },
+        "publisher": "Springer Science and Business Media LLC",
+        "container-title": [
+          "Machine Learning"
+        ],
+        "volume": "45",
+        "issue": "1",
+        "page": "5-32"
+      }
+    },
+    {
+      "id": "REF-013",
+      "authors": "Chen, Tianqi; Guestrin, Carlos",
+      "year": 2016,
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "edition": null,
+      "url": "https://doi.org/10.1145/2939672.2939785",
+      "doi": "10.1145/2939672.2939785",
+      "topics": [
+        "boosting",
+        "regularisation",
+        "nonlinear"
+      ],
+      "access_status": "Partially reviewed",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "reviewed_sections": [
+        "Author/repository abstract only; full methodological arguments not reviewed"
+      ],
+      "crossref": {
+        "DOI": "10.1145/2939672.2939785",
+        "title": [
+          "XGBoost"
+        ],
+        "author": [
+          {
+            "given": "Tianqi",
+            "family": "Chen",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "University of Washington, Seattle, WA, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Carlos",
+            "family": "Guestrin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Washington, Seattle, WA, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2016,
+              8,
+              13
+            ]
+          ]
+        },
+        "publisher": "ACM",
+        "container-title": [
+          "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": "785-794"
+      }
+    },
+    {
+      "id": "REF-014",
+      "authors": "Bergmeir, Christoph; Hyndman, Rob J.; Koo, Bonsoo",
+      "year": 2018,
+      "title": "A Note on the Validity of Cross-validation for Evaluating Autoregressive Time Series Prediction",
+      "edition": null,
+      "url": "https://robjhyndman.com/publications/cv-time-series/",
+      "doi": "10.1016/j.csda.2017.11.003",
+      "topics": [
+        "CV",
+        "autoregression",
+        "conditional validity"
+      ],
+      "access_status": "Partially reviewed",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "reviewed_sections": [
+        "Author/repository abstract only; full methodological arguments not reviewed"
+      ],
+      "crossref": {
+        "DOI": "10.1016/j.csda.2017.11.003",
+        "title": [
+          "A note on the validity of cross-validation for evaluating autoregressive time series prediction"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-3665-9021",
+            "authenticated-orcid": false,
+            "given": "Christoph",
+            "family": "Bergmeir",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Rob J.",
+            "family": "Hyndman",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Bonsoo",
+            "family": "Koo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              4
+            ]
+          ]
+        },
+        "publisher": "Elsevier BV",
+        "container-title": [
+          "Computational Statistics &amp; Data Analysis"
+        ],
+        "volume": "120",
+        "issue": null,
+        "page": "70-83"
+      }
+    },
+    {
+      "id": "REF-015",
+      "authors": "Bailey, David H.; Borwein, Jonathan M.; Lopez de Prado, Marcos; Zhu, Qiji Jim",
+      "year": 2017,
+      "title": "The Probability of Backtest Overfitting",
+      "edition": null,
+      "url": "https://escholarship.org/uc/item/4w1110bb",
+      "doi": "10.21314/JCF.2016.322",
+      "topics": [
+        "multiple trials",
+        "overfitting",
+        "CSCV"
+      ],
+      "access_status": "Partially reviewed",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "reviewed_sections": [
+        "Author/repository abstract only; full methodological arguments not reviewed"
+      ],
+      "crossref": {
+        "DOI": "10.21314/jcf.2016.322",
+        "title": [
+          "The probability of backtest overfitting"
+        ],
+        "author": [
+          {
+            "given": "David",
+            "family": "Bailey",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jonathan",
+            "family": "Borwein",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Marcos",
+            "family": "López de Prado",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Qiji Jim",
+            "family": "Zhu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2016,
+              9
+            ]
+          ]
+        },
+        "publisher": "Infopro Digital Services Limited",
+        "container-title": [
+          "The Journal of Computational Finance"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null
+      },
+      "edition_note": "2017 journal citation; Crossref online-publication date is September 2016"
+    },
+    {
+      "id": "REF-016",
+      "authors": "White, Halbert",
+      "year": 2000,
+      "title": "A Reality Check for Data Snooping",
+      "edition": null,
+      "url": "https://doi.org/10.1111/1468-0262.00152",
+      "doi": "10.1111/1468-0262.00152",
+      "topics": [
+        "multiple testing",
+        "data snooping"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1111/1468-0262.00152",
+        "title": [
+          "A Reality Check for Data Snooping"
+        ],
+        "author": [
+          {
+            "given": "Halbert",
+            "family": "White",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2000,
+              9
+            ]
+          ]
+        },
+        "publisher": "The Econometric Society",
+        "container-title": [
+          "Econometrica"
+        ],
+        "volume": "68",
+        "issue": "5",
+        "page": "1097-1126"
+      }
+    },
+    {
+      "id": "REF-017",
+      "authors": "Diebold, Francis X.; Mariano, Roberto S.",
+      "year": 1995,
+      "title": "Comparing Predictive Accuracy",
+      "edition": null,
+      "url": "https://doi.org/10.1080/07350015.1995.10524599",
+      "doi": "10.1080/07350015.1995.10524599",
+      "topics": [
+        "paired forecast tests",
+        "dependent losses"
+      ],
+      "access_status": "Access required",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Relevant full text not accessed; use authorised UCL Library/publisher access",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "crossref": {
+        "DOI": "10.1080/07350015.1995.10524599",
+        "title": [
+          "Comparing Predictive Accuracy"
+        ],
+        "author": [
+          {
+            "given": "Francis X.",
+            "family": "Diebold",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Roberto S.",
+            "family": "Mariano",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1995,
+              7
+            ]
+          ]
+        },
+        "publisher": "Informa UK Limited",
+        "container-title": [
+          "Journal of Business &amp; Economic Statistics"
+        ],
+        "volume": "13",
+        "issue": "3",
+        "page": "253-263"
+      }
+    },
+    {
+      "id": "REF-018",
+      "authors": "Hyndman, Rob J.; Koehler, Anne B.",
+      "year": 2006,
+      "title": "Another Look at Measures of Forecast Accuracy",
+      "edition": null,
+      "url": "https://doi.org/10.1016/j.ijforecast.2006.03.001",
+      "doi": "10.1016/j.ijforecast.2006.03.001",
+      "topics": [
+        "MAPE",
+        "MASE",
+        "accuracy"
+      ],
+      "access_status": "Partially reviewed",
+      "checked_on": "2026-10-26",
+      "reviewer": "Codex assisting Jimmy",
+      "human_review": "pending",
+      "version": 1,
+      "access_note": "Metadata/landing page only; substantive chapters not inspected",
+      "metadata_verification": "Crossref DOI registration checked; compare edition/year with author/publisher entry",
+      "reviewed_sections": [
+        "Author/repository abstract only; full methodological arguments not reviewed"
+      ],
+      "crossref": {
+        "DOI": "10.1016/j.ijforecast.2006.03.001",
+        "title": [
+          "Another look at measures of forecast accuracy"
+        ],
+        "author": [
+          {
+            "given": "Rob J.",
+            "family": "Hyndman",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Anne B.",
+            "family": "Koehler",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2006,
+              10
+            ]
+          ]
+        },
+        "publisher": "Elsevier BV",
+        "container-title": [
+          "International Journal of Forecasting"
+        ],
+        "volume": "22",
+        "issue": "4",
+        "page": "679-688"
+      }
+    }
+  ]
+}

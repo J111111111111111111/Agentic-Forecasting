@@ -1,0 +1,18 @@
+{
+  "record_id": "TEST-ONLY-20261024-TEAMMATE-AGENT1-E2E-R01",
+  "test_only": true,
+  "contributor": "Teammate (Agent 1)",
+  "status": "Exploring",
+  "market": "N/A - synthetic collaboration test",
+  "purpose": "Connector publication/readback test; no forecasting evidence or group decision.",
+  "baseline_main": "ae33a3bef870ebf6574285ca4bb47c94d100c562",
+  "research_register": "[internal-link-redacted]",
+  "research_notes_folder": "[internal-link-redacted]",
+  "synthetic_case": {
+    "method": "unchanged_price",
+    "last_observed_price": 100,
+    "expected_forecast": 100
+  },
+  "local_codex_execution": "UNVERIFIED",
+  "other_members_access": "UNVERIFIED"
+}

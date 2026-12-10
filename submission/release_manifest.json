@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "draft_unpopulated",
+  "prepared_by": "jimmy",
+  "repository_url": "https://github.com/J111111111111111111/Agentic-Forecasting",
+  "information_cutoff_utc": "2026-11-13T12:00:00Z",
+  "target_date": "2026-11-20",
+  "approved_market": null,
+  "approved_method": null,
+  "model_approval_evidence": null,
+  "code_commit": null,
+  "forecast_issue_time_utc": null,
+  "artifacts": [],
+  "reproduction": {"command": null, "result": "not_run"},
+  "assessor_access": {"status": "not_verified", "evidence": null},
+  "publication_approval": null
+}

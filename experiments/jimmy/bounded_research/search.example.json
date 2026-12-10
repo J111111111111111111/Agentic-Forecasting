@@ -1,0 +1,12 @@
+{
+  "max_experiments": 3,
+  "folds": [
+    {"start": "2017-08-01T00:00:00Z", "end": "2017-12-31T23:00:00Z"},
+    {"start": "2018-01-01T00:00:00Z", "end": "2018-12-14T12:00:00Z"}
+  ],
+  "candidates": [
+    {"id": "ridge-alpha1", "rationale": "Reference regularisation strength", "model": {"name": "ridge", "alpha": 1.0}, "training": {"kind": "expanding", "min_origins": 12}},
+    {"id": "ridge-alpha10", "rationale": "Stronger shrinkage sensitivity", "model": {"name": "ridge", "alpha": 10.0}, "training": {"kind": "expanding", "min_origins": 12}},
+    {"id": "ridge-rolling26", "rationale": "Sensitivity to retaining 26 matured origins", "model": {"name": "ridge", "alpha": 1.0}, "training": {"kind": "rolling", "min_origins": 12, "window_origins": 26}}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "author": "Jimmy",
+  "runs": [
+    "r16",
+    "r17"
+  ],
+  "evidence_sha256": {
+    "data\\research\\jimmy\\2026-11-03-jimmy-sp500-bounded-training-r16\\combined_review.json": "d885d782c62feed21cbcc8c424ee5731eadb63d29aeaae08faa151f5c0df5161",
+    "data\\research\\jimmy\\2026-11-03-jimmy-sp500-bounded-training-r16\\diagnostics.json": "3edc8536e4be0901ec076f87020621b894242a287cfe6cb1f8375069996e3172",
+    "data\\research\\jimmy\\2026-11-03-jimmy-sp500-volatility-extension-r17\\diagnostics.json": "6c1b6f4af55dbf11ef9bf9b384cdf8a27e65ec1d7aef0fcd0c9e53086238cd63",
+    "src\\contributors\\jimmy\\jimmy_sp500_bounded_diagnostics.py": "e5a4ed49db68af66e8a75eb6ed39d3907fc5944563896c4d52081f41a7930d47"
+  },
+  "checks": {
+    "decimal_prediction_checks": 2048,
+    "tolerance_index_points": 1e-08,
+    "candidate_comparison_origins": 256,
+    "failed_executions": 0,
+    "candidates_passing_worst_error_gate": 0,
+    "validation_test_opened": false
+  },
+  "publication": "scoped findings in authorised shared model log only; code and raw artifacts local"
+}

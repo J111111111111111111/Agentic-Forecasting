@@ -1,0 +1,8 @@
+{
+  "sp500_price": {"provider":"yahoo", "symbol":"^GSPC", "frequency":"daily", "unit":"index_points", "field":"Close", "calendar":"XNYS"},
+  "us_10y_yield": {"provider":"fred", "series_id":"DGS10", "frequency":"daily", "unit":"Percent", "field":"value"},
+  "vix": {"provider":"yahoo", "symbol":"^VIX", "frequency":"daily", "unit":"index_points", "field":"Close", "calendar":"XNYS"},
+  "nasdaq100_price": {"provider":"yahoo", "symbol":"^NDX", "frequency":"daily", "unit":"index_points", "field":"Close", "calendar":"XNYS"},
+  "spy_price": {"provider":"yahoo", "symbol":"SPY", "frequency":"daily", "unit":"USD", "field":"Close", "calendar":"XNYS"},
+  "sp500_price_lseg": {"provider":"lseg", "identifier":".SPX", "frequency":"daily", "unit":"index_points", "field":"TRDPRC_1", "fields":["TRDPRC_1", "OPEN_PRC", "HIGH_1", "LOW_1"], "calendar":"XNYS"}
+}

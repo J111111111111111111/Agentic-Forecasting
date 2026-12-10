@@ -1,0 +1,9 @@
+# Jimmy — separately requested early r19 arithmetic, r28
+
+The user explicitly requested a prediction now, independent of the scheduled noon calculation. Interpreted as a separate preliminary research calculation, not the final submission execution. Actual issue time 2026-11-13T05:16:13.407562Z; target 20 November2026 21UTC. No clock changed, no final-run timing gate disabled, no official final bundle written.
+
+Reused exact approved Yahoo-specific frozen Ridge model and existing52-session snapshot; verified published handoff and configuration hash first. Existing calculator input_checks used the real current information-asof timestamp and verified source/CSV identities. Existing arithmetic function calculated NumPy return and independently checked50-digit Decimal arithmetic. No fit, tuning, acquisition, future outcome or heldout evaluation. Inputs/coefficients unchanged.
+
+Baseline12November7592.39990234375; M5 .03245562762147913; V20 .014112413080974374; standardised [1.6666407635032603,2.749417086724669]. Return .008232718824284347. Point7654.90599594127, displayed7654.91. Independent Decimal7654.9059959412691262302090968338550936047159199891; arithmetic passed.
+
+Local ignored evidence: data/research/jimmy/2026-11-13-r19-preliminary-now-r28/preliminary_prediction.json, with source/model/config identities and limitations. Original r19 author Jimmy; disclosed calculator/reconstructed handoff Teammate (Agent 1). No external publication. Scheduled noon final execution remains pending, separately timestamped. Same inputs/state imply same numerical result unless an integrity error intervenes; this is not an independent model, unseen sample or uncertainty estimate. Early remaining horizon differs from the original Friday-noon convention. Yahoo historical publication/revision uncertainty remains. Human submission review still required.

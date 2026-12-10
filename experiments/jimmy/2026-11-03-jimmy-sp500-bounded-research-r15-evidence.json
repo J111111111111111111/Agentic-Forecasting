@@ -1,0 +1,18 @@
+{
+  "author": "Jimmy",
+  "run_id": "r15",
+  "scope": "synthetic implementation verification only",
+  "tests": {
+    "passed": 102,
+    "skipped": 12,
+    "new_checks": 10
+  },
+  "source_sha256": {
+    "src/contributors/jimmy/jimmy_sp500_bounded_research.py": "187eecbe1dd7fc14dbe581294af7b997933c78d4b6194d7aa4d5b9d4d3b6a21d",
+    "tests/agent2/test_jimmy_sp500_bounded_research.py": "87844cb2922656630889cb607a9ccfe7644d599f83e504d653052259dcc31364",
+    "experiments/jimmy/bounded_research/README.md": "71eed8328ef31a558a04a94b482e34d2f228b6ed0493a5f91381fb42d955c2b3",
+    "experiments/jimmy/bounded_research/search.example.json": "ad0c736aeef12966919d55d4b43475808546b451930e25a041dfdcf0c0062716"
+  },
+  "market_data_opened": false,
+  "published": false
+}

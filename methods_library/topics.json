@@ -1,0 +1,52 @@
+{
+  "families": {
+    "traditional": [
+      "No-change and random walk",
+      "Drift and historical mean",
+      "Moving averages and exponential smoothing",
+      "Linear and multiple regression",
+      "Autoregressive and distributed-lag",
+      "ARIMA ARIMAX SARIMAX",
+      "VAR",
+      "GARCH and volatility",
+      "State-space and Kalman",
+      "Regime switching",
+      "Bayesian forecasting"
+    ],
+    "machine_learning": [
+      "Ridge Lasso Elastic Net",
+      "Feature selection and dimensionality reduction",
+      "PCA and latent factors",
+      "Decision trees",
+      "Random forests",
+      "Gradient boosting and XGBoost",
+      "Support vector regression",
+      "Neural-network regression",
+      "RNN and LSTM",
+      "Deep time-series forecasting",
+      "Ensemble forecasting",
+      "Interpretability and feature importance",
+      "Hyperparameter optimisation and regularisation"
+    ],
+    "validation": [
+      "Chronological holdout",
+      "Expanding-window backtesting",
+      "Rolling-window backtesting",
+      "Walk-forward retraining",
+      "Nested time-series validation",
+      "Purged and embargoed splits",
+      "Overlapping labels",
+      "Point-in-time feature availability",
+      "Data revisions and vintages",
+      "Survivorship and selection bias",
+      "Multiple hypothesis testing",
+      "Backtest overfitting",
+      "Structural breaks",
+      "Forecast accuracy metrics",
+      "Model stability",
+      "Sensitivity analysis",
+      "Prediction intervals and scenarios"
+    ]
+  },
+  "note": "Discovery catalogue only. A topic is not executable support or a reviewed method card."
+}

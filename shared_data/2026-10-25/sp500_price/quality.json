@@ -1,0 +1,32 @@
+{
+  "rows": 4228,
+  "issues": {
+    "duplicates": [],
+    "incorrect_order": false,
+    "missing_values": [],
+    "nonfinite_values": [],
+    "nonnumeric_values": [],
+    "outside_range": [],
+    "unit_inconsistency": false,
+    "frequency_mismatch": false,
+    "unexpected_gaps": [],
+    "suspicious_jumps": [],
+    "invalid_values": []
+  },
+  "warnings": [
+    "Jump threshold is a review heuristic; observations are retained."
+  ],
+  "calendar": {
+    "verified": true,
+    "missing_on_non_session_days": [],
+    "observations_on_non_session_days": []
+  },
+  "requires_review": true,
+  "cutoff": {
+    "cutoff": null,
+    "excluded": [],
+    "unknown": 4228,
+    "verified_point_in_time": false
+  },
+  "scope": "Incoming provider response before cutoff; cutoff report covers merged output."
+}
