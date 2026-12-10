@@ -1,6 +1,6 @@
 # Agentic S&P 500 Forecasting System
 
-A modular, audit-grade multi-agent quantitative forecasting system developed for **UCL** (*MSc Banking and Digital Finance*). The system enforces strict separation of concerns across **data acquisition**, **quantitative research & walk-forward backtesting**, and **frozen-model inference**, with cryptographic (SHA-256) provenance, explicit anti-leakage cutoffs, and offline-reproducible evidence bundles.
+This Python project forecasts the next Friday’s S&P 500 close. Three agents collect and validate market data, evaluate forecasting models with walk-forward backtests, and generate forecasts from a frozen model. The repository includes the data snapshots and verification scripts needed to reproduce the results offline.
 
 > Developed solely by **Jimmy Tran** as coursework for UCL (MSc Banking and Digital Finance).
 
@@ -75,7 +75,7 @@ In the controlled `r19` study (711 SPX trading sessions split chronologically in
 
 ---
 
-## Repository Structure
+## Key Repository Paths
 
 ```text
 config/                  # Dataset registry (Yahoo, FRED, LSEG specifications)
@@ -85,14 +85,12 @@ src/
   agent3/                # Agent 3: Frozen-model execution & verification operator
   contributors/
     jimmy/               # Jimmy Tran's S&P 500 empirical studies, audits & packaging scripts
-    teammate_agent1/     # Jimmy Tran's Agent 1 calendar audit & fixtures
 tests/
   agent1/                # Offline unit & schema/cutoff tests for Agent 1
   agent2/                # Offline unit, anti-leakage & S&P 500 study tests for Agent 2
   agent3/                # Offline execution, hash-gate & arithmetic tests for Agent 3
 experiments/
   jimmy/                 # Chronological research records (r01–r28) & evidence JSONs
-  teammate_agent1/       # Agent 1 acquisition & calendar audit records
 methods_library/         # Curated 18-reference quantitative methods catalogue
 shared_data/             # Frozen shared market snapshots & manifests
 submission/              # Peer-review prompt, release manifest & submission docs
