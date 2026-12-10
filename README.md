@@ -4,6 +4,12 @@ This Python project forecasts the next Friday’s S&P 500 close. Three agents co
 
 > Developed solely by **Jimmy Tran** as coursework for UCL (MSc Banking and Digital Finance).
 
+## How accurate were the forecasts?
+
+In the final test period of the `r19` study, the momentum-and-volatility model’s forecasts were off by **about 1.50% on average**. A simple baseline that predicted the index would stay at its latest observed level was off by **about 1.65%**. Both figures use minute-derived closing prices and measure the average size of the percentage error.
+
+[See the full model comparison](#controlled-model-comparison-r19-study)
+
 ---
 
 ## System Architecture
